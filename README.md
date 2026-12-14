@@ -1,4 +1,7 @@
 Shadow shield mass optimization in OpenMC
+
+[![DOI](https://zenodo.org/badge/github/1495675494.svg)](https://doi.org/10.5281/zenodo.25173939)
+
 Monte Carlo transport study of a layered tungsten and lithium hydride shadow shield for compact, fast-spectrum space fission reactors inside an NTP spacecraft.
 Sweep varies the thickness split and layer ordering at fixed thicknesses, and reports payload dose against shield mass.
 
