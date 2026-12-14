@@ -7,7 +7,7 @@ Final result: Tungsten-first is victorious on both dose and mass basis at every 
 Requirements: 
 OpenMC 0.15.3 or higher
 ENDF/B-VIII.0 cross sections, 294K
-Python 3.x, with numpy, pandas, matplotlib, and jupyter
+Python 3.11.0 or higher, with numpy, pandas, matplotlib, and jupyter
 
 Developed and run under WSL2 (Ubuntu) on a Windows 11 OS, using a consumer laptop w/ no dedicated hardware.
 OpenMC requires being told where the cross section library is located: export OPENMC_CROSS_SECTIONS=/path/to/endfb-viii.0-hdf5/cross_sections.xml
